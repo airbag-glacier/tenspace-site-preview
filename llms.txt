@@ -23,6 +23,9 @@
 - [العربية](https://touchigh.github.io/tenspace/ar/)
 - [Русский](https://touchigh.github.io/tenspace/ru/)
 
+## Product pages
+- [Products (English)](https://touchigh.github.io/tenspace/products.html): 16 models with photos and specs from the packaging; the same page exists in every language folder as products.html
+
 ## Facts
 - Battery cells: A-grade; every batch checked before shipping
 - Certificates: CE, RoHS, UN38.3
