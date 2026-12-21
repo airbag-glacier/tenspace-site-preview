@@ -24,7 +24,18 @@
 - [Русский](https://touchigh.github.io/tenspace/ru/)
 
 ## Product pages
-- [Products (English)](https://touchigh.github.io/tenspace/products.html): 16 models with photos and specs from the packaging; the same page exists in every language folder as products.html
+- [All products (English)](https://touchigh.github.io/tenspace/products.html): 293 models in 11 categories, with photos and specs from the packaging and TENSPACE product sheets; every language folder has the same pages
+- [Phone batteries](https://touchigh.github.io/tenspace/products-batteries.html)
+- [Wall chargers](https://touchigh.github.io/tenspace/products-chargers.html)
+- [Car chargers](https://touchigh.github.io/tenspace/products-car-chargers.html)
+- [Power banks](https://touchigh.github.io/tenspace/products-power-banks.html)
+- [Cables](https://touchigh.github.io/tenspace/products-cables.html)
+- [Earphones and speakers](https://touchigh.github.io/tenspace/products-audio.html)
+- [Holders and stands](https://touchigh.github.io/tenspace/products-holders.html)
+- [Screen protectors](https://touchigh.github.io/tenspace/products-glass.html)
+- [Smart watches](https://touchigh.github.io/tenspace/products-wearables.html)
+- [Hubs and adapters](https://touchigh.github.io/tenspace/products-hubs.html)
+- [Sockets, memory and more](https://touchigh.github.io/tenspace/products-more.html)
 
 ## Facts
 - Battery cells: A-grade; every batch checked before shipping
