@@ -14,4 +14,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://cheung-create.github.io/tenspace-site-preview/sitemap.xml
+Sitemap: https://tenspace3c.com/sitemap.xml

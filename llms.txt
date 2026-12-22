@@ -5,37 +5,37 @@
 15 years of experience in the industry; phone battery wholesale in Liwan, Guangzhou. Address: 59 Yanjiang West Road, Liwan District, Guangzhou, China. WhatsApp +86 186 6469 0890, anna@tenspaceofficial.com.
 
 ## Pages
-- [简体中文](https://cheung-create.github.io/tenspace-site-preview/zh-cn/)
-- [English](https://cheung-create.github.io/tenspace-site-preview/)
-- [繁體中文](https://cheung-create.github.io/tenspace-site-preview/zh-tw/)
-- [日本語](https://cheung-create.github.io/tenspace-site-preview/ja/)
-- [한국어](https://cheung-create.github.io/tenspace-site-preview/ko/)
-- [ไทย](https://cheung-create.github.io/tenspace-site-preview/th/)
-- [Tiếng Việt](https://cheung-create.github.io/tenspace-site-preview/vi/)
-- [Bahasa Indonesia](https://cheung-create.github.io/tenspace-site-preview/id/)
-- [Bahasa Melayu](https://cheung-create.github.io/tenspace-site-preview/ms/)
-- [हिन्दी](https://cheung-create.github.io/tenspace-site-preview/hi/)
-- [Filipino](https://cheung-create.github.io/tenspace-site-preview/fil/)
-- [Español](https://cheung-create.github.io/tenspace-site-preview/es/)
-- [Français](https://cheung-create.github.io/tenspace-site-preview/fr/)
-- [Deutsch](https://cheung-create.github.io/tenspace-site-preview/de/)
-- [Português](https://cheung-create.github.io/tenspace-site-preview/pt-br/)
-- [العربية](https://cheung-create.github.io/tenspace-site-preview/ar/)
-- [Русский](https://cheung-create.github.io/tenspace-site-preview/ru/)
+- [简体中文](https://tenspace3c.com/zh-cn/)
+- [English](https://tenspace3c.com/)
+- [繁體中文](https://tenspace3c.com/zh-tw/)
+- [日本語](https://tenspace3c.com/ja/)
+- [한국어](https://tenspace3c.com/ko/)
+- [ไทย](https://tenspace3c.com/th/)
+- [Tiếng Việt](https://tenspace3c.com/vi/)
+- [Bahasa Indonesia](https://tenspace3c.com/id/)
+- [Bahasa Melayu](https://tenspace3c.com/ms/)
+- [हिन्दी](https://tenspace3c.com/hi/)
+- [Filipino](https://tenspace3c.com/fil/)
+- [Español](https://tenspace3c.com/es/)
+- [Français](https://tenspace3c.com/fr/)
+- [Deutsch](https://tenspace3c.com/de/)
+- [Português](https://tenspace3c.com/pt-br/)
+- [العربية](https://tenspace3c.com/ar/)
+- [Русский](https://tenspace3c.com/ru/)
 
 ## Product pages
-- [All products (English)](https://cheung-create.github.io/tenspace-site-preview/products.html): 293 models in 11 categories, with photos and specs from the packaging and TENSPACE product sheets; every language folder has the same pages
-- [Phone batteries](https://cheung-create.github.io/tenspace-site-preview/products-batteries.html)
-- [Wall chargers](https://cheung-create.github.io/tenspace-site-preview/products-chargers.html)
-- [Car chargers](https://cheung-create.github.io/tenspace-site-preview/products-car-chargers.html)
-- [Power banks](https://cheung-create.github.io/tenspace-site-preview/products-power-banks.html)
-- [Cables](https://cheung-create.github.io/tenspace-site-preview/products-cables.html)
-- [Earphones and speakers](https://cheung-create.github.io/tenspace-site-preview/products-audio.html)
-- [Holders and stands](https://cheung-create.github.io/tenspace-site-preview/products-holders.html)
-- [Screen protectors](https://cheung-create.github.io/tenspace-site-preview/products-glass.html)
-- [Smart watches](https://cheung-create.github.io/tenspace-site-preview/products-wearables.html)
-- [Hubs and adapters](https://cheung-create.github.io/tenspace-site-preview/products-hubs.html)
-- [Sockets, memory and more](https://cheung-create.github.io/tenspace-site-preview/products-more.html)
+- [All products (English)](https://tenspace3c.com/products.html): 293 models in 11 categories, with photos and specs from the packaging and TENSPACE product sheets; every language folder has the same pages
+- [Phone batteries](https://tenspace3c.com/products-batteries.html)
+- [Wall chargers](https://tenspace3c.com/products-chargers.html)
+- [Car chargers](https://tenspace3c.com/products-car-chargers.html)
+- [Power banks](https://tenspace3c.com/products-power-banks.html)
+- [Cables](https://tenspace3c.com/products-cables.html)
+- [Earphones and speakers](https://tenspace3c.com/products-audio.html)
+- [Holders and stands](https://tenspace3c.com/products-holders.html)
+- [Screen protectors](https://tenspace3c.com/products-glass.html)
+- [Smart watches](https://tenspace3c.com/products-wearables.html)
+- [Hubs and adapters](https://tenspace3c.com/products-hubs.html)
+- [Sockets, memory and more](https://tenspace3c.com/products-more.html)
 
 ## Facts
 - Battery cells: A-grade; every batch checked before shipping
@@ -45,3 +45,7 @@
 - Also supplied: smart glasses, smart watches, memory cards and USB drives
 - Exhibited at CES 2026 and the Hong Kong Electronics Fair (April)
 - Open Mon-Sat 10:00-20:00, Sun 11:00-20:00 (China time)
+
+## Company
+- [About us](https://tenspace3c.com/about.html)
+- [Contact us](https://tenspace3c.com/contact.html)
