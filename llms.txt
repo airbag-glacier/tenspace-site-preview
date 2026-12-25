@@ -41,7 +41,7 @@ Two product groups; every language folder has the same pages.
 
 ## Facts
 - Phone battery factory: electrode coating, pressing and cutting, cell winding, sorting, capacity test, final check
-- Battery cells: A-grade; every batch checked before shipping
+- Battery cells: A-grade, made in-house; every batch checked before shipping
 - Batteries: CE and RoHS marks, UN38.3 transport test reports
 - OEM logo and packaging: about 30 days; small trial orders accepted
 - Contact us to arrange a factory visit, on site or by video
